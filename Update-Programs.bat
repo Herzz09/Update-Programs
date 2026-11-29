@@ -1,4 +1,10 @@
 
+:: Header:
+:: dev: Herzz09
+:: date: 29/11/2026
+:: name: Update-Programs.bat
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :: 1. Initials commands
 @echo off
 chcp 65001>nul
