@@ -28,7 +28,7 @@ $now = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
 
 $scriptsDir = Join-Path (Split-Path $Folder -Parent) 'Scripts'
 $logsDir = $Folder
-$detailFile = Join-Path $logsDir 'update_detail.json'
+$detailFile = Join-Path $logsDir 'update_detailed.json'
 $solutionsFile = Join-Path $scriptsDir 'update_soluctions.ps1'
 if (-not (Test-Path -LiteralPath $logsDir)) { [void](New-Item -ItemType Directory -Path $logsDir -Force) }
 
