@@ -1,8 +1,8 @@
 
 # Header:
 # dev: Herzz09
-# data: 29/11/2026
-# nome: update_windows.ps1
+# datr: 29/11/2026
+# name: update_windows.ps1
 
 ###################################################################################################################################
 Set-ExecutionPolicy RemoteSigned -Scope Process -Force
